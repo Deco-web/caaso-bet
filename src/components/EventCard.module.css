@@ -19,7 +19,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 1.1rem;
+  margin-bottom: 1rem;
+  gap: 0.5rem;
 }
 
 .sportBadge {
@@ -36,57 +37,37 @@
   letter-spacing: 1.5px;
   text-transform: uppercase;
   color: var(--text-muted);
+  flex-shrink: 0;
 }
 
 .time {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.65rem;
   color: var(--text-muted);
+  text-align: right;
 }
 
-.teams {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+/* Corpo do evento — título e subtítulo */
+.eventBody {
   margin-bottom: 1.1rem;
+  min-height: 52px;
 }
 
-.team {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-}
-
-.avatar {
-  width: 44px;
-  height: 44px;
-  border-radius: 0;
-  background: var(--surface3);
-  border: 1px solid var(--border);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--yellow);
-  font-weight: 700;
-}
-
-.teamName {
+.eventTitle {
   font-family: var(--font-body);
-  font-size: 0.72rem;
-  font-weight: 600;
+  font-size: 0.92rem;
+  font-weight: 700;
   color: var(--text);
-  letter-spacing: 0.5px;
-  text-align: center;
+  margin-bottom: 0.3rem;
+  line-height: 1.3;
 }
 
-.vs {
+.eventSub {
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 0.62rem;
   color: var(--text-muted);
-  letter-spacing: 3px;
+  letter-spacing: 0.3px;
+  line-height: 1.4;
 }
 
 .odds {

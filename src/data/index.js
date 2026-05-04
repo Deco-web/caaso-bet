@@ -1,90 +1,136 @@
-export const SPORTS_TABS = [
-  { id: 'futebol',   label: 'Futebol',    icon: '⚽' },
-  { id: 'basquete',  label: 'Basquete',   icon: '🏀' },
-  { id: 'volei',     label: 'Vôlei',      icon: '🏐' },
-  { id: 'atletismo', label: 'Atletismo',  icon: '🏃' },
-  { id: 'natacao',   label: 'Natação',    icon: '🏊' },
+export const CATEGORIAS = [
+  { id: 'docentes',      label: 'Docentes',      icon: '📢' },
+  { id: 'funcionarios',  label: 'Funcionários',   icon: '🔧' },
+  { id: 'alunos',        label: 'Alunos',         icon: '🎓' },
+  { id: 'assembleia',    label: 'Assembleia',     icon: '🏛️' },
+  { id: 'terceirizados', label: 'Terceirizados',  icon: '⚖️' },
 ];
 
-export const EVENTS = {
-  futebol: [
+export const GREVES = {
+  docentes: [
     {
-      id: 'f1', sport: 'Futebol', time: 'Hoje 19:00',
-      teamA: { abbr: 'CAA', name: 'CAASO' },
-      teamB: { abbr: 'FEA', name: 'FEA' },
-      odds: { a: 1.85, draw: 3.20, b: 2.10 },
+      id: 'd1', category: 'Docentes', icon: '📢',
+      time: 'Ativo · Semana 4',
+      title: 'Greve dos Docentes FFLCH',
+      subtitle: 'São Paulo — Pauta salarial e plano de carreira',
+      optA: 'Encerra', optB: 'Continua',
+      odds: { a: 2.40, draw: 3.80, b: 1.55 },
+      drawLabel: 'Acordo',
     },
     {
-      id: 'f2', sport: 'Futebol', time: 'Amanhã 15:00',
-      teamA: { abbr: 'ICM', name: 'ICMC' },
-      teamB: { abbr: 'EES', name: 'EESC' },
-      odds: { a: 2.15, draw: 2.90, b: 1.75 },
+      id: 'd2', category: 'Docentes', icon: '📢',
+      time: 'Ativo · Semana 2',
+      title: 'Paralisação Docentes EESC',
+      subtitle: 'São Carlos — Reajuste e condições de trabalho',
+      optA: 'Resolve', optB: 'Escala',
+      odds: { a: 1.85, draw: 3.20, b: 2.60 },
+      drawLabel: 'Pauta',
     },
     {
-      id: 'f3', sport: 'Futebol', time: 'Sex 18:30',
-      teamA: { abbr: 'FDR', name: 'FDRP' },
-      teamB: { abbr: 'IQS', name: 'IQSC' },
-      odds: { a: 1.65, draw: 3.50, b: 2.40 },
-    },
-  ],
-  basquete: [
-    {
-      id: 'b1', sport: 'Basquete', time: 'Hoje 20:00',
-      teamA: { abbr: 'USP', name: 'USP' },
-      teamB: { abbr: 'UNI', name: 'UNICAMP' },
-      odds: { a: 1.90, draw: 1.55, b: 2.05 },
-      drawLabel: '1X',
-    },
-    {
-      id: 'b2', sport: 'Basquete', time: 'Quinta 19:30',
-      teamA: { abbr: 'POL', name: 'POLI' },
-      teamB: { abbr: 'IME', name: 'IME' },
-      odds: { a: 1.70, draw: 3.80, b: 2.20 },
+      id: 'd3', category: 'Docentes', icon: '📢',
+      time: 'Previsto · Esta semana',
+      title: 'Greve ICB — Biociências',
+      subtitle: 'São Paulo — Cortes orçamentários no departamento',
+      optA: 'Não ocorre', optB: 'Deflagrada',
+      odds: { a: 1.65, draw: 3.50, b: 2.30 },
+      drawLabel: 'Parcial',
     },
   ],
-  volei: [
+  funcionarios: [
     {
-      id: 'v1', sport: 'Vôlei', time: 'Quarta 18:00',
-      teamA: { abbr: 'IME', name: 'IME' },
-      teamB: { abbr: 'POL', name: 'POLI' },
-      odds: { a: 2.30, draw: 3.10, b: 1.80 },
+      id: 'f1', category: 'Funcionários', icon: '🔧',
+      time: 'Ativo · Dia 9',
+      title: 'Greve Técnicos Administrativos',
+      subtitle: 'USP São Paulo — SINTUSP — Piso salarial',
+      optA: 'Acordo', optB: 'Mantém',
+      odds: { a: 3.10, draw: 2.50, b: 1.60 },
+      drawLabel: 'Negoc.',
+    },
+    {
+      id: 'f2', category: 'Funcionários', icon: '🔧',
+      time: 'Ativo · Dia 3',
+      title: 'Paralisação Refeitório Central',
+      subtitle: 'Butantã — Terceirizados + funcionários CLT',
+      optA: 'Retorna', optB: 'Continua',
+      odds: { a: 2.20, draw: 3.40, b: 1.80 },
+      drawLabel: 'Acordo',
     },
   ],
-  atletismo: [
+  alunos: [
     {
-      id: 'a1', sport: 'Atletismo', time: 'Sáb 09:00',
-      teamA: { abbr: 'EFE', name: 'EEFE' },
-      teamB: { abbr: 'FCF', name: 'FCFRP' },
-      odds: { a: 1.45, draw: 4.20, b: 3.00 },
+      id: 'a1', category: 'Alunos', icon: '🎓',
+      time: 'Ativo · Dia 5',
+      title: 'Ocupação Prédio de Letras',
+      subtitle: 'FFLCH — Contra corte de bolsas pós-graduação',
+      optA: 'Desocupa', optB: 'Permanece',
+      odds: { a: 1.95, draw: 4.80, b: 2.30 },
+      drawLabel: 'Expande',
+    },
+    {
+      id: 'a2', category: 'Alunos', icon: '🎓',
+      time: 'Previsto · Quinta-feira',
+      title: 'Greve Estudantil IFSC',
+      subtitle: 'São Carlos — Solidariedade à greve dos docentes',
+      optA: 'Não ocorre', optB: 'Ocorre',
+      odds: { a: 2.80, draw: 3.50, b: 1.70 },
+      drawLabel: 'Híbrido',
     },
   ],
-  natacao: [
+  assembleia: [
     {
-      id: 'n1', sport: 'Natação', time: 'Dom 10:00',
-      teamA: { abbr: 'EES', name: 'EESC' },
-      teamB: { abbr: 'FZE', name: 'FZEA' },
-      odds: { a: 1.55, draw: 3.90, b: 2.60 },
+      id: 'as1', category: 'Assembleia', icon: '🏛️',
+      time: 'Hoje · 18h — Praça do Relógio',
+      title: 'Assembleia Geral USP',
+      subtitle: 'Pauta: aprovação da greve geral universitária',
+      optA: 'Aprova', optB: 'Rejeita',
+      odds: { a: 2.10, draw: 3.80, b: 2.40 },
+      drawLabel: 'Adia',
+    },
+    {
+      id: 'as2', category: 'Assembleia', icon: '🏛️',
+      time: 'Amanhã · 14h — Auditório FFLCH',
+      title: 'Votação SINTUSP — Reajuste',
+      subtitle: 'Proposta de 18% vs inflação acumulada de 22,4%',
+      optA: 'Aprovação', optB: 'Rejeição',
+      odds: { a: 1.75, draw: 2.60, b: 3.20 },
+      drawLabel: 'Contra-prop.',
+    },
+  ],
+  terceirizados: [
+    {
+      id: 't1', category: 'Terceirizados', icon: '⚖️',
+      time: 'Ativo · Dia 12',
+      title: 'Greve Limpeza e Manutenção',
+      subtitle: 'Campus Butantã — COBES — Trabalhadores terceirizados',
+      optA: 'Acordo parcial', optB: 'Continua',
+      odds: { a: 2.90, draw: 5.20, b: 1.65 },
+      drawLabel: 'Rescisão',
     },
   ],
 };
 
+// Mantém compatibilidade legada para o Hero preview
+export const SPORTS_TABS = CATEGORIAS;
+export const EVENTS     = GREVES;
+
 export const LIVE_EVENTS = [
   {
     id: 'l1',
-    sport: 'Futebol — Liga Interunidades',
-    clock: "72'",
-    teamA: { name: 'CAASO', score: 2, winning: true },
-    teamB: { name: 'FEA',   score: 1, winning: false },
-    odds: { a: 1.35, draw: 5.50, b: 7.20 },
+    sport: 'Assembleia · FFLCH — São Paulo',
+    clock: '3ª HORA',
+    teamA: { name: 'A FAVOR', score: 287, winning: true  },
+    teamB: { name: 'CONTRA',  score: 193, winning: false },
+    odds: { a: 1.45, draw: 4.80, b: 3.60 },
+    drawLabel: 'Impasse',
   },
   {
     id: 'l2',
-    sport: 'Basquete — Interunidades SP',
-    clock: '3º QUARTO',
-    teamA: { name: 'IME',  score: 48, winning: false },
-    teamB: { name: 'POLI', score: 55, winning: true  },
-    odds: { a: 3.10, draw: 1.40, b: 1.55 },
-    drawLabel: 'X2',
+    sport: 'Negociação · SINTUSP × Reitoria',
+    clock: '2ª RODADA',
+    teamA: { name: 'PROPOSTA', score: 312, winning: false },
+    teamB: { name: 'IMPASSE',  score: 489, winning: true  },
+    odds: { a: 2.80, draw: 2.20, b: 3.40 },
+    drawLabel: 'Nova rodada',
   },
 ];
 
@@ -98,9 +144,9 @@ export const RANKING = [
 ];
 
 export const PRIZES = [
-  { medal: '🥇', label: '1º Lugar',     value: 'R$ 1.500' },
-  { medal: '🥈', label: '2º Lugar',     value: 'R$ 900'   },
-  { medal: '🥉', label: '3º Lugar',     value: 'R$ 600'   },
-  { medal: '🎖️', label: '4º – 6º Lugar', value: 'R$ 500'  },
-  { medal: '🏆', label: 'Campeão do Mês', value: 'R$ 5.000', highlight: true },
+  { medal: '🥇', label: '1º Lugar',       value: 'R$ 1.500' },
+  { medal: '🥈', label: '2º Lugar',       value: 'R$ 900'   },
+  { medal: '🥉', label: '3º Lugar',       value: 'R$ 600'   },
+  { medal: '🎖️', label: '4º – 6º Lugar',  value: 'R$ 500'   },
+  { medal: '🏆', label: 'Profeta do Mês', value: 'R$ 5.000', highlight: true },
 ];

@@ -54,9 +54,9 @@ function LiveCard({ event }) {
       </div>
 
       <div className={styles.oddsStrip}>
-        <OddButton sport={event.sport} match={matchLabel} selection={`${event.teamA.name} Vence`} odd={event.odds.a} label={event.teamA.name} />
-        <OddButton sport={event.sport} match={matchLabel} selection={event.drawLabel ?? 'Empate'} odd={event.odds.draw} label={event.drawLabel ?? 'Empate'} />
-        <OddButton sport={event.sport} match={matchLabel} selection={`${event.teamB.name} Vence`} odd={event.odds.b} label={event.teamB.name} />
+        <OddButton sport={event.sport} match={matchLabel} selection={event.teamA.name}       odd={event.odds.a}    label={event.teamA.name} />
+        <OddButton sport={event.sport} match={matchLabel} selection={event.drawLabel ?? 'Impasse'} odd={event.odds.draw} label={event.drawLabel ?? 'Impasse'} />
+        <OddButton sport={event.sport} match={matchLabel} selection={event.teamB.name}       odd={event.odds.b}    label={event.teamB.name} />
       </div>
     </div>
   );
@@ -72,7 +72,7 @@ export default function LiveSection() {
             Ao Vivo
           </div>
           <h2 className={styles.title}>EM ANDAMENTO</h2>
-          <p className={styles.sub}>Apostas ao vivo com odds atualizadas em tempo real.</p>
+          <p className={styles.sub}>Assembleias e negociações ao vivo. Odds mudam a cada novo voto.</p>
         </div>
 
         <div className={styles.grid}>

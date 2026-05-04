@@ -9,17 +9,17 @@ export default function Ranking() {
       <div className={styles.inner}>
         <div className={styles.head}>
           <p className={styles.label}>Classificação</p>
-          <h2 className={styles.title}>RANKING DA SEMANA</h2>
-          <p className={styles.sub}>Os melhores apostadores universitários da semana.</p>
+          <h2 className={styles.title}>TOP PROFETAS</h2>
+          <p className={styles.sub}>Os maiores acertadores das greves universitárias da semana.</p>
         </div>
 
         <div className={styles.grid}>
-          {/* Table */}
+          {/* Tabela */}
           <div className={styles.table}>
             <div className={styles.tableHead}>
               <span>#</span>
               <span>Apostador</span>
-              <span>Vitórias</span>
+              <span>Acertos</span>
               <span>Taxa</span>
               <span>Lucro</span>
             </div>
@@ -45,7 +45,7 @@ export default function Ranking() {
             ))}
           </div>
 
-          {/* Prize card */}
+          {/* Card de prêmios */}
           <div className={styles.prizeCard}>
             <div className={styles.prizeHeader}>
               <p className={styles.prizeLabel}>Premiação Semanal</p>

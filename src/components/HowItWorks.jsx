@@ -5,8 +5,8 @@ const STEPS = [
     desc: 'Crie sua conta com seu e-mail USP. Verificação rápida e segura em menos de 2 minutos.' },
   { num: '02', icon: '💰', label: 'Passo 02', title: 'Deposite',
     desc: 'Adicione créditos via PIX ou cartão. Saldo disponível instantaneamente para suas apostas.' },
-  { num: '03', icon: '⚡', label: 'Passo 03', title: 'Aposte',
-    desc: 'Escolha os eventos, monte seu bilhete múltiplo e torça pelos seus times favoritos da USP.' },
+  { num: '03', icon: '📢', label: 'Passo 03', title: 'Aposte na Greve',
+    desc: 'Escolha a greve, monte seu bilhete múltiplo e preveja se a reitoria vai ceder — ou os trabalhadores vão manter a pressão.' },
 ];
 
 export default function HowItWorks() {
@@ -16,7 +16,7 @@ export default function HowItWorks() {
         <div className={styles.head}>
           <p className={styles.label}>Como Funciona</p>
           <h2 className={styles.title}>SIMPLES E RÁPIDO</h2>
-          <p className={styles.sub}>Comece a apostar nos eventos universitários em três passos simples.</p>
+          <p className={styles.sub}>Comece a apostar nos movimentos grevistas da USP em três passos simples.</p>
         </div>
 
         <div className={styles.grid}>
