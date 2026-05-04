@@ -1,0 +1,23 @@
+.toast {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--yellow);
+  padding: 0.7rem 1rem;
+  border-radius: 0;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  z-index: 9999;
+  transform: translateY(14px);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.25s;
+  max-width: 280px;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.5);
+  color: var(--text);
+  letter-spacing: 0.3px;
+}
+
+.show { transform: translateY(0); opacity: 1; }

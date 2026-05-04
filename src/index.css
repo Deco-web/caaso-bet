@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;600;700&family=Outfit:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;900&display=swap');
+
+:root {
+  /* Superfícies */
+  --black:       #06080F;
+  --surface:     #0C0F1A;
+  --surface2:    #111525;
+  --surface3:    #181E32;
+
+  /* Cores CAASO/USP */
+  --yellow:      #F5C400;
+  --yellow-light:#FFD740;
+  --yellow-dim:  rgba(245,196,0,0.1);
+  --yellow-glow: rgba(245,196,0,0.22);
+
+  /* Azul USP */
+  --blue:        #0052B4;
+  --blue-light:  #1E6FE8;
+  --blue-dim:    rgba(0,82,180,0.15);
+
+  /* Utilitárias */
+  --green:       #00D97E;
+  --red:         #FF3B47;
+  --orange:      #FF6100;
+
+  /* Texto */
+  --text:        #EEE9DE;
+  --text-muted:  #5D6585;
+
+  /* Bordas */
+  --border:      rgba(255,255,255,0.08);
+  --border-gold: rgba(245,196,0,0.2);
+
+  /* Tipografia */
+  --font-display: 'Anton', sans-serif;
+  --font-mono:    'IBM Plex Mono', monospace;
+  --font-body:    'Outfit', sans-serif;
+  --font-cond:    'Barlow Condensed', sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--black);
+  /* Papel milimetrado — vibe de engenharia USP */
+  background-image: radial-gradient(circle, rgba(255,255,255,0.032) 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: var(--text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root { min-height: 100vh; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--black); }
+::-webkit-scrollbar-thumb { background: var(--yellow); border-radius: 0; }

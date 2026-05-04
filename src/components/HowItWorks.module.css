@@ -1,0 +1,134 @@
+.section {
+  padding: 5rem 2rem;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.inner { max-width: 1400px; margin: 0 auto; }
+
+.head {
+  max-width: 520px;
+  margin: 0 auto 3.5rem;
+  text-align: center;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--yellow);
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+  line-height: 0.95;
+  letter-spacing: 0.5px;
+  margin-bottom: 0;
+}
+
+.sub { color: var(--text-muted); font-size: 0.88rem; margin-top: 0.5rem; }
+
+/* Grid de passos — sem cards arredondados, bordas funcionais */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  border: 1px solid var(--border);
+}
+
+.card {
+  background: var(--surface2);
+  border-right: 1px solid var(--border);
+  padding: 2.5rem 2rem;
+  text-align: left;
+  transition: background 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+.card:last-child { border-right: none; }
+.card:hover { background: var(--surface3); }
+
+/* Número grande no fundo — como jersey de jogador */
+.bgNum {
+  font-family: var(--font-mono);
+  font-size: 5.5rem;
+  line-height: 1;
+  color: rgba(245,196,0,0.06);
+  position: absolute;
+  top: 0.5rem; right: 1.25rem;
+  font-weight: 700;
+  pointer-events: none;
+  user-select: none;
+}
+
+.icon {
+  width: 52px; height: 52px;
+  background: var(--surface3);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--yellow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  font-size: 1.4rem;
+  border-radius: 0;
+  transition: background 0.2s;
+}
+
+.card:hover .icon { background: rgba(245,196,0,0.08); }
+
+.step {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--yellow);
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+  line-height: 1.05;
+}
+
+.desc { font-size: 0.85rem; color: var(--text-muted); line-height: 1.65; }
+
+.cta { text-align: center; margin-top: 2.5rem; }
+
+.btn {
+  padding: 0.85rem 2.5rem;
+  background: var(--yellow);
+  border: none;
+  color: #000;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-radius: 0;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.btn:hover {
+  background: var(--yellow-light);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .section { padding: 3.5rem 1.25rem; }
+  .grid { grid-template-columns: 1fr; }
+  .card { border-right: none; border-bottom: 1px solid var(--border); }
+  .card:last-child { border-bottom: none; }
+}
